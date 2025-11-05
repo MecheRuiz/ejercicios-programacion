@@ -25,21 +25,22 @@ Creado con fines educativos y de repaso para estudiantes y desarrolladores que d
 ```bash
 cd python/basicos
 python3 hola_mundo.py
+```
 
-
-### Java
-
+###  Java
+```
 cd java/basicos
 javac HolaMundo.java
 java HolaMundo
+```
 
 ### PHP
-
+```
 php php/basicos/hola_mundo.php
-
+```
 ### SQL
 ## Puedes ejecutar las consultas en MySQL o MariaDB usando:
-
+```
 SOURCE sql/consultas_basicas.sql;
-
+```
 
